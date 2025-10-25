@@ -1,0 +1,22 @@
+.card {
+  background: #3b82f620;
+  border-left: 3px solid #3b82f6;
+  border-radius: 6px;
+  padding: 3px 6px;
+  font-size: 12px;
+  margin-top: 2px;
+  overflow: hidden;
+}
+
+.title {
+  font-weight: 600;
+  color: #1f2937;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.time {
+  font-size: 11px;
+  color: #6b7280;
+}

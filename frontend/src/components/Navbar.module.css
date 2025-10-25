@@ -1,0 +1,30 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  padding: 12px 30px;
+  border-radius: 12px;
+}
+
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logoIcon {
+  color: #3b82f6;
+  font-size: 22px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.author {
+  font-size: 13px;
+  color: #6b7280;
+}
